@@ -1,0 +1,34 @@
+{
+  "best_checkpoint": "/kaggle/working/aasist_l_run/checkpoints/best.pt",
+  "asv_score_file": "/kaggle/input/datasets/mahimyadav2006/ladataset/LA/ASVspoof2019_LA_asv_scores/ASVspoof2019.LA.asv.eval.gi.trl.scores.txt",
+  "runtime": {
+    "device": "cuda",
+    "gpu_name": "Tesla T4",
+    "gpu_memory_gb": 14.6,
+    "use_amp": true,
+    "tf32_enabled": true,
+    "num_workers": 4,
+    "batch_size": 32,
+    "eval_batch_size": 32,
+    "num_epochs": 25,
+    "torch_compile_enabled": false,
+    "compile_mode": null,
+    "validate_audio_files": true,
+    "initial_cuda_probe_error": null,
+    "runtime_events": []
+  },
+  "observed_training_seconds": 17468.755165463997,
+  "observed_training_time": "4h 51m 09s",
+  "dev": {
+    "num_files": 24844,
+    "loss": 0.06884634827625452,
+    "eer": 1.5743086172118927,
+    "min_tDCF": null
+  },
+  "eval": {
+    "num_files": 71237,
+    "loss": 0.1310715771543289,
+    "eer": 2.2701871020649453,
+    "min_tDCF": 0.07219734565221411
+  }
+}

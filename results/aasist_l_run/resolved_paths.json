@@ -1,0 +1,10 @@
+{
+  "dataset_root": "/kaggle/input/datasets/mahimyadav2006/ladataset/LA",
+  "train_audio_dir": "/kaggle/input/datasets/mahimyadav2006/ladataset/LA/ASVspoof2019_LA_train/flac",
+  "dev_audio_dir": "/kaggle/input/datasets/mahimyadav2006/ladataset/LA/ASVspoof2019_LA_dev/flac",
+  "eval_audio_dir": "/kaggle/input/datasets/mahimyadav2006/ladataset/LA/ASVspoof2019_LA_eval/flac",
+  "train_protocol": "/kaggle/input/datasets/mahimyadav2006/ladataset/LA/ASVspoof2019_LA_cm_protocols/ASVspoof2019.LA.cm.train.trn.txt",
+  "dev_protocol": "/kaggle/input/datasets/mahimyadav2006/ladataset/LA/ASVspoof2019_LA_cm_protocols/ASVspoof2019.LA.cm.dev.trl.txt",
+  "eval_protocol": "/kaggle/input/datasets/mahimyadav2006/ladataset/LA/ASVspoof2019_LA_cm_protocols/ASVspoof2019.LA.cm.eval.trl.txt",
+  "asv_score_file": "/kaggle/input/datasets/mahimyadav2006/ladataset/LA/ASVspoof2019_LA_asv_scores/ASVspoof2019.LA.asv.eval.gi.trl.scores.txt"
+}
